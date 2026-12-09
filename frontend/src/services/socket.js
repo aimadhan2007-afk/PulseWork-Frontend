@@ -1,0 +1,5 @@
+// Creates the Socket.IO connection. The JWT cookie is sent automatically.
+import { io } from "socket.io-client";
+import { API_URL } from "./api";
+
+export const createSocket = () => io(API_URL, { withCredentials: true });
